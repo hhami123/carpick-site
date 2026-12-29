@@ -12,19 +12,19 @@ a{color:var(--mint)}p,li{color:var(--fg)}.muted,em{color:var(--muted);font-style
 nav{margin-top:40px;padding-top:18px;border-top:1px solid #8884;font-size:15px;color:var(--muted)}nav a{margin-right:16px}</style></head>
 <body><main><header><img src="icon.png" alt=""><a href="./">CarPick</a></header>
 <h1>Privacy policy</h1>
-<p><em>Last updated: December 10, 2026</em></p>
+<p><em>Last updated: December 29, 2026</em></p>
 <p>CarPick helps you remember and rate the rental cars you drive. It is built to keep your information on your iPhone. This policy explains what CarPick stores, what leaves your device, and the choices you have.</p>
 <h2>The short version</h2>
 <ul>
 <li>Your journal, ratings, notes, photos and trip details stay on your iPhone.</li>
 <li>CarPick has no ads and no tracking, and it doesn't sell or share your data. It keeps anonymous counts of a few taps on its first-time Home screen, with no ID, and you can turn them off.</li>
 <li>There's no CarPick account, sign-up or password.</li>
-<li>Only a few things ever leave your iPhone: a car's make and model, used to find its photo, its crash-test rating and other renters' totals; renter reports, only if you choose to share them; feedback, only when you send it; and the anonymous tap counts described below.</li>
+<li>Only a few things ever leave your iPhone: a car's make and model, used to find its photo, its crash-test rating and other renters' totals; a rental company and airport code, used to find other renters' totals; the destination you type for a rental, used to place it on your journal map; renter reports, only if you choose to share them; feedback, only when you send it; and the anonymous tap counts described below.</li>
 </ul>
 <h2>What stays on your iPhone</h2>
 <p>Everything you enter stays on your device. That includes your cars, rentals, ratings, notes, trip types, dates, places, rental branches, costs, mileage and walk-around photos.</p>
 <ul>
-<li><strong>Voice reviews.</strong> When you dictate a review, Apple's speech recognition turns it into text on your iPhone, where supported.</li>
+<li><strong>Voice reviews.</strong> When you dictate a review, Apple's speech recognition turns it into text on your iPhone, where supported. If your iPhone or language doesn't support that, Apple processes the recording on its servers.</li>
 <li><strong>Reading your review.</strong> CarPick reads what you type or say to suggest tags, ratings and luggage fit. On supported devices this uses Apple's on-device language model, and your text isn't sent anywhere.</li>
 <li><strong>Receipts and emails.</strong> When you import a receipt, a PDF or a saved rental email, CarPick reads it on your iPhone to fill in the rental. Nothing is uploaded, and the file itself isn't kept.</li>
 <li><strong>Rental coverage.</strong> When you check coverage, CarPick stores the name of the card you chose (for example, "Chase Sapphire Reserve") and your answers for that trip. It never asks for or stores a card number.</li>
@@ -33,17 +33,19 @@ nav{margin-top:40px;padding-top:18px;border-top:1px solid #8884;font-size:15px;c
 </ul>
 <h2>What leaves your iPhone</h2>
 <h3>Car photos</h3>
-<p>To show a photo of a model, CarPick sends that car's make and model (for example, "Toyota RAV4") to Wikipedia and Wikimedia Commons. It sends nothing else about you or your trips. Like any website, those services receive your device's IP address when the request is made; see the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia Foundation privacy policy</a>. You can turn this off in <strong>Settings → Car photos</strong>.</p>
+<p>To show a photo of a model, CarPick sends that car's make and model (for example, "Toyota RAV4") to Wikipedia and Wikimedia Commons. It sends nothing else about you or your trips. Like any website, those services receive your device's IP address when the request is made; see the <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikimedia Foundation privacy policy</a>. You can turn this off in <strong>Settings → Privacy and sharing</strong>.</p>
+<h3>Places you type</h3>
+<p>To put your rentals on the map in your journal, CarPick sends the destination you typed (for example, "Denver") to Apple Maps. It doesn't use your iPhone's location. To avoid this, leave the destination blank.</p>
 <h3>iCloud sync (if turned on)</h3>
 <p>If iCloud sync is available and turned on, your journal syncs through your own private iCloud account using Apple's CloudKit. Apple stores this data under its own privacy policy, and CarPick's developer can't see it.</p>
 <h3>Crash-test ratings</h3>
 <p>To show a car's crash-test rating, CarPick sends its make, model and year to the US National Highway Traffic Safety Administration (NHTSA). It sends nothing else about you; see <a href="https://www.nhtsa.gov/about-nhtsa/privacy-policy">NHTSA's privacy policy</a>.</p>
 <h3>Renter reports (only if you share)</h3>
-<p>Renter reports help other renters know what to expect at a rental counter. Sharing is off until you agree to it, and you can turn it off at any time in <strong>Settings → Renter reports</strong>.</p>
-<p>If you share, CarPick sends only these answers: the month of the rental, the rental company and airport code, the class you booked and whether you got it, a wait-time range, whether there was a charge after return and its type, the car model, your comfort and space ratings, and ranges for party size and checked bags. If you add or change ratings later, the same report is updated.</p>
+<p>Renter reports help other renters know what to expect at a rental counter. Sharing is off until you agree to it, and you can turn it off at any time in <strong>Settings → Privacy and sharing</strong>.</p>
+<p>If you share, CarPick sends only these answers: the month of the rental, the rental company and airport code, the class you booked and what you got (including whether an upgrade was free or paid), a wait-time range, whether there was a charge after return and its type, the car model, your comfort and space ratings, ranges for party size and checked bags, whether you'd rent the car again, and the likes and complaints you picked from a fixed list (for example, "Loud on the highway"). If you change any of these answers later, the same report is updated. If you agreed to share in a version of CarPick that sent fewer answers, it keeps sending only the earlier answers until you agree to the new list. The new ones are whether an upgrade was free or paid, whether you'd rent the car again, and your likes and complaints.</p>
 <p>A renter report <strong>never</strong> includes your name, email, notes, exact dates, photos, receipts, amounts, card or member numbers, license plates or location history.</p>
 <p>Reports are stored with Supabase, a database service, under an anonymous ID created on your iPhone. The ID isn't tied to your name, email or Apple ID; it only lets you change or delete what you sent. Other renters never see individual reports, only totals for a branch or a car, and only after enough people have answered.</p>
-<p>To show what other renters said about a car, CarPick also sends that car's make and model to the same database when you open the car's page. This happens whether or not you share your own reports, and it sends nothing else about you.</p>
+<p>To show what other renters said, CarPick also asks the same database for totals. It sends a car's make and model when you open that car's page, and a rental company and airport code when you open a rental that has a report. When you open Community, it sends the make and model of the last car you returned, and the company and airport code from that rental's report. This happens whether or not you share your own reports, and it sends nothing else about you.</p>
 <h3>Anonymous usage counts (you can turn them off)</h3>
 <p>CarPick counts a few taps on its first-time Home screen, to learn whether it helps people get started: which of its buttons and tool tiles was tapped, when that screen was first shown, and when a first rental was added. Each count holds only the event's name, the app version and build, and the day (no time). There's no ID of any kind, so two counts can't be linked to each other or to you, and nothing about your rentals, cars, places, amounts or cards is sent. The counts aren't used for advertising or tracking and aren't shared.</p>
 <p>To stop them, turn off <strong>Settings → Privacy and sharing → Share anonymous usage counts</strong>. Counts that haven't been sent yet are deleted when you do.</p>
@@ -51,13 +53,15 @@ nav{margin-top:40px;padding-top:18px;border-top:1px solid #8884;font-size:15px;c
 <p>When you send feedback from the app, CarPick sends what you wrote, the kind you picked (something's broken, confusing or an idea), a screenshot only if you add one, and the app version and build, your iOS version, your iPhone model, the screen you sent it from and whether the app was in light or dark mode. Nothing is sent until you tap Send.</p>
 <p>Feedback is stored with Supabase under the same anonymous ID as renter reports, whether or not you share renter reports. It never includes your rentals, cars, places, amounts, or card or member numbers, but a screenshot shows whatever was on your screen, so check it before you send. Feedback is used only to fix and improve CarPick. <strong>Delete what I've shared</strong> removes it, screenshots included.</p>
 
+<h3>Purchases</h3>
+<p>If you buy something in CarPick, Apple handles the payment. CarPick never sees your card or billing details.</p>
 <h2>Children</h2>
 <p>CarPick isn't directed at children under 13 and doesn't knowingly collect information from them.</p>
 <h2>Deleting your data</h2>
 <ul>
 <li><strong>Your journal.</strong> Delete cars and rentals in the app, or delete the app to remove everything stored on your iPhone.</li>
 <li><strong>Synced data.</strong> Manage iCloud data in the iOS Settings app, under your name → iCloud.</li>
-<li><strong>Renter reports and feedback.</strong> Tap <strong>Settings → Renter reports → Delete what I've shared</strong> to delete every report and piece of feedback you sent, screenshots included. They're removed at once, though copies may remain in Supabase's backups until those expire. If your iPhone is erased before you delete them, contact us.</li>
+<li><strong>Renter reports and feedback.</strong> Tap <strong>Settings → Privacy and sharing → Delete what I've shared</strong> to delete every report and piece of feedback you sent, screenshots included. They're removed at once, though copies may remain in Supabase's backups until those expire. If your iPhone is erased before you delete them, contact us.</li>
 </ul>
 <h2>Changes</h2>
 <p>If this policy changes, the updated version will be posted here with a new date.</p>
